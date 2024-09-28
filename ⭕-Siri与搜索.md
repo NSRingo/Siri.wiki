@@ -84,7 +84,7 @@ R.I.P🪦(2021.10.16~2024.05.21)
   - [x] 来自APPLE的建议(SUGGESTIONS FROM APPLE)
   - [x] Siri建议(Siri Suggestions)
 * 已知可用的信息卡片:
-  - [x] 天气 (已在`🆕新版Siri_Suggestions.*`中修复，搜索关键词`城市名 天气`或`天气 城市名`，例如`天气 上海`，不是所有城市都有天气搜索结果)
+  - [x] 天气 (搜索关键词`城市名 天气`或`天气 城市名`，例如`天气 上海`，不是所有城市都有天气搜索结果)
   - [x] Siri资料(Siri Knowledge)  截图:[macOS](../blob/main/images/screenshot/Siri%20Knowledge%20-%20Spotlight%20-%20macOS.png?raw=true "Siri Knowledge - Spotlight - macOS")
   - [x] Siri建议的网站(Siri Suggested Websites)
   - [x] 维基百科 (macOS端需要Surge启用“增强模式”)

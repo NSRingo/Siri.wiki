@@ -131,7 +131,7 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
   * 不含`规则集`，需要自行添加`规则集`至`设置`-`分流`-`引用`并设置`策略偏好`
   * 🆕点击一键安装: [Siri.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite%5Fremote%22%3A%5B%22https%3A%2Fgithub%2Ecom%2FNSRingo%2FWeatherKit%2Freleases%2Flatest%2Fdownload%2FSiri%2Esnippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%E2%AD%95%20Siri%20%26%20Search%22%5D%7D " iRingo: ⭕ Siri & Search")
   * `重写`链接: [Siri.snippet](../releases/latest/download/Siri.snippet " iRingo: ⭕ Siri & Search")
-    * macOS用`规则集`:[Look_Up.Wikipedia.list](../releases/latest/download/Look_Up.Wikipedia.list "Wikipedia for Look Up")
+    * macOS用`规则集`:[LookUp.Wikipedia.list](../releases/latest/download/LookUp.Wikipedia.list "Look Up - Wikipedia")
     * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
 * Surge:
   * iOS 专用：
@@ -142,16 +142,20 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
       * 需要5.5.0(2589)及以上版本
       * 可通过`模块`的`编辑参数…`功能自定义内置`策略组`名称
       * 默认`策略组`名为`🌑Proxy`
-      * 内置 macOS 用`域名集`:[Look_Up.Wikipedia.list](../releases/latest/download/Look_Up.Wikipedia.list "Wikipedia for Look Up")
+      * 内置 macOS 用`域名集`:[LookUp.Wikipedia.list](../releases/latest/download/LookUp.Wikipedia.list "Look Up - Wikipedia")
         * 此`域名集`只作用于macOS的`词典`的维基百科与`查询`的维基百科搜索集成
       * 需要开启Surge的`增强模式`
       * 🆕点击一键安装: [Siri.macOS.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/NSRingo/WeatherKit/releases/latest/download/Siri.macOS.sgmodule " iRingo: ⭕ Siri & Spotlight")
       * `模块`链接:[Siri.macOS.sgmodule](../releases/latest/download/Siri.macOS.sgmodule " iRingo: ⭕ Siri & Spotlight")
 * Stash:
-  * 需要1.6.2(309)及以上版本
-  * `覆写`内置代理规则
-  * 🆕点击一键安装: [Siri.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/WeatherKit/releases/latest/download/Siri.stoverride " iRingo: ⭕ Siri & Search")
-  * `覆写`链接: [Siri.stoverride](../releases/latest/download/Siri.stoverride " iRingo: ⭕ Siri & Search")
+  * iOS 专用：
+    * 需要1.6.2(309)及以上版本
+    * 🆕点击一键安装: [Siri.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/WeatherKit/releases/latest/download/Siri.stoverride " iRingo: ⭕ Siri & Search")
+    * `覆写`链接: [Siri.stoverride](../releases/latest/download/Siri.stoverride " iRingo: ⭕ Siri & Search")
+  * macOS 专用：
+    * `覆写`内置代理规则
+    * 🆕点击一键安装: [Siri.macOS.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/WeatherKit/releases/latest/download/Siri.macOS.stoverride " iRingo: ⭕ Siri & Spotlight")
+    * `覆写`链接: [Siri.macOS.stoverride](../releases/latest/download/Siri.macOS.stoverride " iRingo: ⭕ Siri & Spotlight")
 * Shadowrocket:
   * 🆕点击一键安装(Shadowrocket): [Siri.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/NSRingo/WeatherKit/releases/latest/download/Siri.srmodule " iRingo: ⭕ Siri & Search")
   * `模块`链接: [Siri.srmodule](../releases/latest/download/Siri.srmodule " iRingo: ⭕ Siri & Search")

@@ -132,7 +132,7 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
   * 🆕点击一键安装: [Siri.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite%5Fremote%22%3A%5B%22https%3A%2Fgithub%2Ecom%2FNSRingo%2FWeatherKit%2Freleases%2Flatest%2Fdownload%2FSiri%2Esnippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%E2%AD%95%20Siri%20%26%20Search%22%5D%7D " iRingo: ⭕ Siri & Search")
   * `重写`链接: [Siri.snippet](../releases/latest/download/Siri.snippet " iRingo: ⭕ Siri & Search")
     * macOS用`规则集`:[LookUp.Wikipedia.list](../releases/latest/download/LookUp.Wikipedia.list "Look Up - Wikipedia")
-    * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
+    * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集。
 * Surge:
   * iOS 专用：
       * 需要5.9.0及以上版本

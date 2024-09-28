@@ -83,24 +83,24 @@ R.I.P🪦(2021.10.16~2024.05.21)
   - [x] 来自APPLE的内容(CONTENT FROM APPLE)
   - [x] 来自APPLE的建议(SUGGESTIONS FROM APPLE)
   - [x] Siri建议(Siri Suggestions)
-    * 已知可用的信息卡片:
-    - [x] 天气 (搜索关键词`城市名 天气`或`天气 城市名`，例如`天气 上海`，不是所有城市都有天气搜索结果)
-    - [x] Siri资料(Siri Knowledge)  截图:[macOS](../blob/main/images/screenshot/Siri%20Knowledge%20-%20Spotlight%20-%20macOS.png?raw=true "Siri Knowledge - Spotlight - macOS")
-    - [x] Siri建议的网站(Siri Suggested Websites)
-    - [x] 维基百科 (macOS端需要Surge启用“增强模式”)
-    - [ ] 地图 (当地图为中国区时不显示内容，有知道解决方法或成因的请联系我)
-    - [x] 体育  截图:[macOS](../blob/main/images/screenshot/Sports%20-%20Spotlight%20-%20macOS.png?raw=true "Sports - Spotlight - macOS") / [iOS](./ScreenShots/Sports%20-%20Spotlight%20-%20iOS.jpeg?raw=true "Sports - Spotlight - iOS")
-    - [x] 股票  截图:[macOS](../blob/main/images/screenshot/Stock%20-%20Spotlight%20-%20macOS.png?raw=true "Stock - Spotlight - macOS")
-    - [x] 航班  截图:[macOS](../blob/main/images/screenshot/Flights%20-%20Spotlight%20-%20macOS.png?raw=true "Flights - Spotlight - macOS")
-    - [x] App Store\Mac App Store  截图:[macOS](../blob/main/images/screenshot/Mac%20App%20Store%20-%20Spotlight%20-%20macOS.png?raw=true "Mac App Store - Spotlight - macOS") / [iOS](../blob/main/images/screenshot/App%20Store%20-%20Spotlight%20-%20iOS.jpeg?raw=true "App Store - Spotlight - iOS")
-    - [x] 电影 & 电视节目
-      - [x] tv  截图:[macOS](../blob/main/images/screenshot/tv%20-%20Spotlight%20-%20macOS.png?raw=true "tv - Spotlight - macOS")
-      - [x] iTunes
-    - [x] 音乐
-      - [x] Apple Music  截图:[macOS](../blob/main/images/screenshot/Apple%20Music%20-%20Spotlight%20-%20macOS.png?raw=true "Apple Music - Spotlight - macOS") / [iOS](../blob/main/images/screenshot/Apple%20Music%20-%20Spotlight%20-%20iOS.jpeg?raw=true "Apple Music - Spotlight - iOS")
-      - [x] iTunes
-    - [x] 新闻
-    - [ ] Twitter集成 (官方功能列表中有此功能，有知道解决方法或成因的请联系我)
+* 已知可用的信息卡片:
+  - [x] 天气 (搜索关键词`城市名 天气`或`天气 城市名`，例如`天气 上海`，不是所有城市都有天气搜索结果)
+  - [x] Siri资料(Siri Knowledge)  截图:[macOS](../blob/main/images/screenshot/Siri%20Knowledge%20-%20Spotlight%20-%20macOS.png?raw=true "Siri Knowledge - Spotlight - macOS")
+  - [x] Siri建议的网站(Siri Suggested Websites)
+  - [x] 维基百科 (macOS端需要Surge启用“增强模式”)
+  - [ ] 地图 (当地图为中国区时不显示内容，有知道解决方法或成因的请联系我)
+  - [x] 体育  截图:[macOS](../blob/main/images/screenshot/Sports%20-%20Spotlight%20-%20macOS.png?raw=true "Sports - Spotlight - macOS") / [iOS](./ScreenShots/Sports%20-%20Spotlight%20-%20iOS.jpeg?raw=true "Sports - Spotlight - iOS")
+  - [x] 股票  截图:[macOS](../blob/main/images/screenshot/Stock%20-%20Spotlight%20-%20macOS.png?raw=true "Stock - Spotlight - macOS")
+  - [x] 航班  截图:[macOS](../blob/main/images/screenshot/Flights%20-%20Spotlight%20-%20macOS.png?raw=true "Flights - Spotlight - macOS")
+  - [x] App Store\Mac App Store  截图:[macOS](../blob/main/images/screenshot/Mac%20App%20Store%20-%20Spotlight%20-%20macOS.png?raw=true "Mac App Store - Spotlight - macOS") / [iOS](../blob/main/images/screenshot/App%20Store%20-%20Spotlight%20-%20iOS.jpeg?raw=true "App Store - Spotlight - iOS")
+  - [x] 电影 & 电视节目
+    - [x] tv  截图:[macOS](../blob/main/images/screenshot/tv%20-%20Spotlight%20-%20macOS.png?raw=true "tv - Spotlight - macOS")
+    - [x] iTunes
+  - [x] 音乐
+    - [x] Apple Music  截图:[macOS](../blob/main/images/screenshot/Apple%20Music%20-%20Spotlight%20-%20macOS.png?raw=true "Apple Music - Spotlight - macOS") / [iOS](../blob/main/images/screenshot/Apple%20Music%20-%20Spotlight%20-%20iOS.jpeg?raw=true "Apple Music - Spotlight - iOS")
+    - [x] iTunes
+  - [x] 新闻
+  - [ ] Twitter集成 (官方功能列表中有此功能，有知道解决方法或成因的请联系我)
 
 ## 配置方法
   * 方法1: 直接使用

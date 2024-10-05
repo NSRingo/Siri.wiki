@@ -1,29 +1,21 @@
-```
-⚠️注意，本文适用于 iOS 17、macOS 14、watchOS 10 及以下版本
-Siri 区分「询问 Siri」和「Siri 建议」两部分
-注意鉴别需求与说明
-```
-
+> ⚠️注意，本文适用于 iOS 17、macOS 14、watchOS 10 及以下版本。  
+> Siri 区分「询问 Siri」和「Siri 建议」两部分。  
+> 注意鉴别需求与说明。  
 
 # 询问 Siri (Ask Siri)
-```
-⚠️「询问 Siri」的网络请求使用的`guzzoni.apple.com`，不可以通过 MitM 改写请求。
-```
+> ⚠️「询问 Siri」的网络请求使用的`guzzoni.apple.com`，不可以通过 MitM 改写请求。
 
 # Siri 建议 (Siri Suggestions)
-```
-⚠️从 iOS 17.6 开始，「Siri 建议」的网络请求使用的`api.smoot.apple.com`，不再可以通过 MitM 改写请求。
-⚠️此模块已暂停更新。
-⚠️低于 iOS 17.6 仍可正常使用。
-```
-```
-R.I.P🪦(2021.10.16~2024.05.21)
-⚠️最高支持
-* iOS 17.5.1 (21F90)
-* iPadOS 17.5.1 (21F90)
-* macOS 14.5 RC (23F79)
-* watchOS 10.5 RC 2 (21T576)
-```
+> ⚠️从 iOS 17.6 开始，「Siri 建议」的网络请求使用的`api.smoot.apple.com`，不再可以通过 MitM 改写请求。  
+> ⚠️此模块已暂停更新。  
+> ⚠️低于 iOS 17.6 仍可正常使用。  
+
+> R.I.P🪦(2021.10.16~2024.05.21)  
+> ⚠️最高支持  
+> * iOS 17.5.1 (21F90)
+> * iPadOS 17.5.1 (21F90)
+> * macOS 14.5 RC (23F79)
+> * watchOS 10.5 RC 2 (21T576)
 
 ## 简介
   * 保持模块启用,即可强制激活启用「Siri建议/来自APPLE的内容/来自APPLE的建议」
@@ -106,7 +98,7 @@ R.I.P🪦(2021.10.16~2024.05.21)
   * 方法1: 直接使用
     * 默认开启所有功能，地区设置为`🇸🇬新加坡`，语言自动跟随系统语言。
   * 方法2: 配合`BoxJs`及订阅使用
-    * 安装方法及下载链接详见: [🧰 BoxJs](../../BoxJs)
+    * 安装方法及下载链接详见: [🧰 BoxJs](../../BoxJs/wiki)
   * 方法3: 配合`argument`字段使用:
     * 此方法可以将相关脚本及配置固化到Loon、Surge或Stash的配置文件中
     * Loon与Surge可以使用[@baranwang](https://github.com/baranwang)的[Surge模块Argument代理](https://sgmodule-argument-proxy.vercel.app/)直接生成带配置的专属模块

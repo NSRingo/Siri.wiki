@@ -2,10 +2,10 @@
 > Siri 区分「询问 Siri」和「Siri 建议」两部分。  
 > 注意鉴别需求与说明。  
 
-# 询问 Siri (Ask Siri)
+## 询问 Siri (Ask Siri)
 > ⚠️「询问 Siri」所使用的`guzzoni.apple.com`，不可以通过 MitM 改写请求。
 
-# Siri 建议 (Siri Suggestions)
+## Siri 建议 (Siri Suggestions)
 > ~~⚠️从 iOS 17.6 开始，「Siri 建议」激活所使用的`api.smoot.apple.com`，不再可以通过 MitM 改写请求。~~   
 > ⚠️  以通过推送安全响应更新，禁止 MitM iOS 15 至 iOS 18「Siri 建议」激活所使用的`api.smoot.apple.com`的网络请求。  
 > ~~⚠️低于 iOS 17.6 仍可正常使用。~~  
@@ -18,11 +18,11 @@
 > * ~~macOS 14.5 RC (23F79)~~
 > * ~~watchOS 10.5 RC 2 (21T576)~~
 
-## 简介
+### 简介
   * 保持模块启用,即可强制激活启用「Siri建议/来自APPLE的内容/来自APPLE的建议」
 
-## 使用说明
-### 标准（首次）激活流程
+### 使用说明
+#### 标准（首次）激活流程
 * 如启用本模块后未立刻生效，可按照下列步骤激活「来自APPLE的内容\来自APPLE的建议\Siri建议」:
   1. 启用[`📍定位服务`](./📍-定位服务)模块（地区不可以设置为`🇨🇳CN`，可辅以`全局代理`确保稳定）
   2. 开启`✈️飞行模式`的同时，保持`Wi-Fi`或`有线网络`连接
@@ -43,7 +43,7 @@
     * 重启设备必定触发一次Siri配置文件下发检测
       * 注意开启VPN的“开机自启”等相关功能，以便第一时间截取到下发的配置文件链接，如错过链接只能重试
     * 切换国家地区设置、飞行模式全局触发定位监测有概率触发Siri配置下发检测
-### 其他激活/刷新配置文件方式
+#### 其他激活/刷新配置文件方式
 * 不同地区的服务器提供的功能、搜索结果、建议有所不同，可通过下列手段触发配置文件下发从而刷新分配的服务器
   * macOS上关闭再开启`系统偏好设置`-`聚焦`-`Siri建议`
   * iOS上关闭再开启`设置`-`Siri与搜索`-`来自APPLE的内容`和`来自APPLE的建议`
@@ -51,7 +51,7 @@
   * 等待约半小时，「Siri建议」会根据`基于网络的地区检测`结果向服务器`*.smoot.apple.com/bag`请求刷新区域设置与功能可用状态
   * 激活过程中修改[`📍定位服务`](./📍-定位服务)来模拟不同地区的`基于网络的地区检测`结果
 
-## 功能列表
+### 功能列表
 * 在以下位置及功能中可用:
   - [x] 聚焦搜索(Spotlight)
   - [x] 查询(Look Up)
@@ -95,7 +95,7 @@
   - [x] 新闻
   - [ ] Twitter集成 (官方功能列表中有此功能，有知道解决方法或成因的请联系我)
 
-## 配置方法
+### 配置方法
   * 方法1: 直接使用
     * 默认开启所有功能，地区设置为`🇸🇬新加坡`，语言自动跟随系统语言。
   * 方法2: 配合`BoxJs`及订阅使用
@@ -109,7 +109,7 @@
 Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps"&Functions="flightutilities,lookup,mail,messages,news,safari,siri,spotlight,visualintelligence"&Safari_Smart_History=true
 ```
 
-## 安装链接
+### 安装链接
 * Loon:
   * 需要2.1.18(377)及以上版本
   * `插件`内置代理规则
@@ -153,7 +153,7 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
   * 🆕点击一键安装(Shadowrocket): [Siri.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/NSRingo/Siri/releases/latest/download/Siri.srmodule " iRingo: ⭕ Siri & Search")
   * `模块`链接: [Siri.srmodule](../releases/latest/download/Siri.srmodule " iRingo: ⭕ Siri & Search")
 
-# 更新日志
+### 更新日志
 * v3.1.0
   * 优化与修复
     1. 移除 NanoCat-Me 的 URL polyfill, 改为 Web API 的 URL 

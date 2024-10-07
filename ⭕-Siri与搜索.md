@@ -3,12 +3,12 @@
 > 注意鉴别需求与说明。  
 
 # 询问 Siri (Ask Siri)
-> ⚠️「询问 Siri」的网络请求使用的`guzzoni.apple.com`，不可以通过 MitM 改写请求。
+> ⚠️「询问 Siri」所使用的`guzzoni.apple.com`，不可以通过 MitM 改写请求。
 
 # Siri 建议 (Siri Suggestions)
-> ⚠️从 iOS 17.6 开始，「Siri 建议」的网络请求使用的`api.smoot.apple.com`，不再可以通过 MitM 改写请求。  
-> ⚠️此模块已暂停更新。  
-> ⚠️低于 iOS 17.6 仍可正常使用。  
+> ~~⚠️从 iOS 17.6 开始，~~ ⚠️iOS 15 至 iOS 18「Siri 建议」激活所使用的`api.smoot.apple.com`，不再可以通过 MitM 改写请求。  
+> ~~⚠️低于 iOS 17.6 仍可正常使用。~~  
+> ⚠️此模块已停止更新。  
 
 > R.I.P🪦(2021.10.16~2024.05.21)  
 > ⚠️最高支持  

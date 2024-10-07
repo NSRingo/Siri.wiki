@@ -6,16 +6,17 @@
 > ⚠️「询问 Siri」所使用的`guzzoni.apple.com`，不可以通过 MitM 改写请求。
 
 # Siri 建议 (Siri Suggestions)
-> ~~⚠️从 iOS 17.6 开始，~~ ⚠️iOS 15 至 iOS 18「Siri 建议」激活所使用的`api.smoot.apple.com`，不再可以通过 MitM 改写请求。  
+> ~~⚠️从 iOS 17.6 开始，「Siri 建议」激活所使用的`api.smoot.apple.com`，不再可以通过 MitM 改写请求。~~   
+> ⚠️  以通过推送安全响应更新，禁止 MitM iOS 15 至 iOS 18「Siri 建议」激活所使用的`api.smoot.apple.com`的网络请求。  
 > ~~⚠️低于 iOS 17.6 仍可正常使用。~~  
 > ⚠️此模块已停止更新。  
 
 > R.I.P🪦(2021.10.16~2024.05.21)  
-> ⚠️最高支持  
-> * iOS 17.5.1 (21F90)
-> * iPadOS 17.5.1 (21F90)
-> * macOS 14.5 RC (23F79)
-> * watchOS 10.5 RC 2 (21T576)
+> ~~⚠️最高支持~~  
+> * ~~iOS 17.5.1 (21F90)~~
+> * ~~iPadOS 17.5.1 (21F90)~~
+> * ~~macOS 14.5 RC (23F79)~~
+> * ~~watchOS 10.5 RC 2 (21T576)~~
 
 ## 简介
   * 保持模块启用,即可强制激活启用「Siri建议/来自APPLE的内容/来自APPLE的建议」

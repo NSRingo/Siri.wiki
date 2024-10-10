@@ -108,7 +108,7 @@
 ```
 Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps"&Functions="flightutilities,lookup,mail,messages,news,safari,siri,spotlight,visualintelligence"&Safari_Smart_History=true
 ```
-<!--rehype:ignore:start-->
+
 ### 安装链接
 * Loon:
   * 需要2.1.18(377)及以上版本
@@ -186,4 +186,3 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
     5. 兼容系统设置中的自定义地区设置(自定义货币，计量单位等）
   * 优化与修复
     1. 同步来自🍿️ [DualSubs](https://t.me/GetSomeFriesChannel/61) 的代码结构和逻辑
-<!--rehype:ignore:end-->

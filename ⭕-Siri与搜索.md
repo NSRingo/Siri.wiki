@@ -109,6 +109,7 @@
 Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps"&Functions="flightutilities,lookup,mail,messages,news,safari,siri,spotlight,visualintelligence"&Safari_Smart_History=true
 ```
 
+<!--ignore:start-->
 ### 安装链接
 * Loon:
   * 需要2.1.18(377)及以上版本
@@ -152,6 +153,7 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
 * Shadowrocket:
   * 🆕点击一键安装(Shadowrocket): [Siri.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/NSRingo/Siri/releases/latest/download/Siri.srmodule " iRingo: ⭕ Siri & Search")
   * `模块`链接: [Siri.srmodule](../releases/latest/download/Siri.srmodule " iRingo: ⭕ Siri & Search")
+<!--ignore:end-->
 
 ### 更新日志
 * v3.1.0

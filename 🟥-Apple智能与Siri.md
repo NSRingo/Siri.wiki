@@ -25,8 +25,9 @@ todo
 
 ### 配置方法
 
-
+<!--ignore:start-->
 ### 安装链接
 
+<!--ignore:end-->
 
 ### 更新日志

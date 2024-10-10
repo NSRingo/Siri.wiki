@@ -1,6 +1,8 @@
+<!--ignore:start-->
 > ⚠️注意，本文适用于 iOS 17、macOS 14、watchOS 10 及以下版本。  
 > Siri 区分「询问 Siri」和「Siri 建议」两部分。  
 > 注意鉴别需求与说明。  
+<!--ignore:end-->
 
 ## 询问 Siri (Ask Siri)
 > ⚠️「询问 Siri」所使用的`guzzoni.apple.com`，不可以通过 MitM 改写请求。

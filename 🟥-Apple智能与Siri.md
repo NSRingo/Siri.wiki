@@ -1,6 +1,8 @@
+<!--ignore:start-->
 > ⚠️注意，本文适用于 iOS 18、macOS 15、watchOS 11 及以上版本  
 > Siri 区分「Siri 请求」和「Siri 建议」两部分  
 > 注意鉴别需求与说明  
+<!--ignore:end-->
 
 ## Siri 请求 (Siri Requests)
 ### 简介

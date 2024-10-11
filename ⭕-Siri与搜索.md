@@ -8,7 +8,7 @@
 > ⚠️「询问 Siri」所使用的`guzzoni.apple.com`，不可以通过 MitM 改写请求。
 
 ## Siri 建议 (Siri Suggestions)
-> ⚠️  以通过推送安全响应更新  
+> ⚠️  已通过推送安全响应更新  
 > 禁止 MitM iOS 15 至 iOS 18「Siri 建议」激活所使用的`api.smoot.apple.com`的网络请求   
 > 此模块已停止更新  
 > R.I.P🪦(2021.10.16~2024.05.21)  
